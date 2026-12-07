@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ApexFrame Studio — High-Converting SaaS Launch Videos, Ad Creatives & Social Growth</title>
+  <meta name="description" content="Studio-grade SaaS launch videos, animated product demos, viral Shorts/Reels, and automated Meta/YouTube growth — delivered in 48 hours." />
+  <style>
+    :root {
+      --bg: #07090f;
+      --card: #0f131f;
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #f3f6fc;
+      --muted: #9aa4b8;
+      --accent: #3b82f6;
+      --accent2: #8b5cf6;
+      --green: #10b981;
+      --amber: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 18% 0%, rgba(59,130,246,0.18), transparent 42%),
+                  radial-gradient(circle at 82% 8%, rgba(139,92,246,0.16), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 0 22px; }
+    nav {
+      position: sticky; top: 0; z-index: 50;
+      backdrop-filter: blur(14px);
+      background: rgba(7, 9, 15, 0.78);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex; align-items: center; justify-content: space-between;
+      height: 68px; gap: 16px;
+    }
+    .brand {
+      display: flex; align-items: center; gap: 10px;
+      font-weight: 800; font-size: 1.1rem; letter-spacing: -0.02em;
+    }
+    .logo-mark {
+      width: 34px; height: 34px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      display: grid; place-items: center; font-weight: 900; font-size: 1rem;
+      box-shadow: 0 6px 24px rgba(59,130,246,0.35);
+    }
+    .nav-links { display: flex; align-items: center; gap: 22px; font-size: 0.92rem; color: var(--muted); }
+    .nav-links a:hover { color: var(--text); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 12px 22px; border-radius: 12px; font-weight: 700; font-size: 0.95rem;
+      cursor: pointer; border: 1px solid transparent; transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color: #fff; box-shadow: 0 10px 30px rgba(59,130,246,0.32);
+    }
+    .btn-ghost {
+      background: rgba(255,255,255,0.04); border-color: var(--border); color: var(--text);
+    }
+    .btn-ghost:hover { border-color: rgba(255,255,255,0.22); }
+    .btn-wa {
+      background: #16a34a; color: #fff; box-shadow: 0 10px 26px rgba(22,163,74,0.28);
+    }
+    .hero { padding: 84px 0 64px; text-align: center; }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 7px 14px; border-radius: 999px; font-size: 0.82rem; font-weight: 600;
+      background: rgba(59,130,246,0.12); border: 1px solid rgba(59,130,246,0.32); color: #93c5fd;
+      margin-bottom: 22px;
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 10px var(--green); }
+    h1 {
+      font-size: clamp(2.15rem, 5.2vw, 3.85rem); font-weight: 900;
+      letter-spacing: -0.035em; line-height: 1.08; max-width: 880px; margin: 0 auto 20px;
+    }
+    .grad {
+      background: linear-gradient(90deg, #60a5fa, #a78bfa, #34d399);
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+    }
+    .lead {
+      font-size: clamp(1.02rem, 2vw, 1.2rem); color: var(--muted);
+      max-width: 680px; margin: 0 auto 32px;
+    }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+    .trust {
+      margin-top: 38px; display: flex; flex-wrap: wrap; gap: 22px; justify-content: center;
+      color: var(--muted); font-size: 0.88rem;
+    }
+    .trust span strong { color: var(--text); }
+
+    section { padding: 68px 0; }
+    .sec-head { text-align: center; max-width: 680px; margin: 0 auto 42px; }
+    .sec-head h2 { font-size: clamp(1.7rem, 3.5vw, 2.5rem); font-weight: 850; letter-spacing: -0.025em; margin-bottom: 10px; }
+    .sec-head p { color: var(--muted); }
+
+    .demo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+    .demo-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 20px;
+      overflow: hidden; display: flex; flex-direction: column;
+    }
+    .video-box {
+      position: relative; aspect-ratio: 9 / 16; max-height: 460px; background: #04060a;
+      display: grid; place-items: center; overflow: hidden;
+    }
+    .video-box video { width: 100%; height: 100%; object-fit: cover; }
+    .demo-body { padding: 18px 20px 22px; }
+    .tag {
+      display: inline-block; font-size: 0.72rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.06em; padding: 4px 10px; border-radius: 999px;
+      background: rgba(59,130,246,0.14); color: #93c5fd; margin-bottom: 10px;
+    }
+    .demo-body h3 { font-size: 1.08rem; font-weight: 800; margin-bottom: 6px; }
+    .demo-body p { font-size: 0.9rem; color: var(--muted); }
+
+    .currency-bar {
+      display: flex; justify-content: center; margin-bottom: 30px;
+    }
+    .toggle {
+      display: inline-flex; padding: 5px; border-radius: 14px;
+      background: var(--card); border: 1px solid var(--border); gap: 6px;
+    }
+    .toggle button {
+      border: 0; background: transparent; color: var(--muted); font-weight: 700;
+      padding: 9px 18px; border-radius: 10px; cursor: pointer; font-size: 0.9rem;
+    }
+    .toggle button.active {
+      background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #fff;
+    }
+
+    .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; }
+    .price-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 22px;
+      padding: 28px; display: flex; flex-direction: column; justify-content: space-between;
+      position: relative;
+    }
+    .price-card.featured {
+      border-color: rgba(59,130,246,0.65);
+      box-shadow: 0 20px 60px rgba(59,130,246,0.16);
+    }
+    .badge-pop {
+      position: absolute; top: -12px; right: 20px;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      color: #fff; font-size: 0.72rem; font-weight: 800; letter-spacing: 0.05em;
+      padding: 5px 12px; border-radius: 999px; text-transform: uppercase;
+    }
+    .plan-name { font-size: 1.12rem; font-weight: 800; margin-bottom: 6px; }
+    .plan-desc { font-size: 0.88rem; color: var(--muted); margin-bottom: 18px; }
+    .price { font-size: 2.35rem; font-weight: 900; letter-spacing: -0.03em; margin-bottom: 18px; }
+    .price span { font-size: 0.92rem; font-weight: 600; color: var(--muted); }
+    .feat-list { list-style: none; display: grid; gap: 10px; margin-bottom: 24px; font-size: 0.92rem; color: #dbe3f3; }
+    .feat-list li::before { content: "✓ "; color: var(--green); font-weight: 900; margin-right: 6px; }
+
+    .cta-box {
+      background: linear-gradient(135deg, rgba(59,130,246,0.18), rgba(139,92,246,0.16));
+      border: 1px solid rgba(59,130,246,0.35); border-radius: 26px;
+      padding: 46px 28px; text-align: center;
+    }
+    .cta-box h2 { font-size: clamp(1.6rem, 3.2vw, 2.3rem); font-weight: 900; margin-bottom: 12px; }
+    .cta-box p { color: var(--muted); max-width: 600px; margin: 0 auto 26px; }
+
+    footer {
+      border-top: 1px solid var(--border); padding: 32px 0; text-align: center;
+      color: var(--muted); font-size: 0.86rem;
+    }
+    @media (max-width: 680px) { .nav-links { display: none; } }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="wrap nav-inner">
+      <a href="#" class="brand">
+        <div class="logo-mark">A</div>
+        <span>ApexFrame Studio</span>
+      </a>
+      <div class="nav-links">
+        <a href="#work">Sample Work</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#book">Free 12s Teaser</a>
+      </div>
+      <a id="nav-cta" href="#book" class="btn btn-primary" style="padding: 9px 16px; font-size: 0.86rem;">Book a Project</a>
+    </div>
+  </nav>
+
+  <header class="hero wrap">
+    <div class="pill"><span class="dot"></span> Accepting 4 new clients this week · 48-Hour Delivery</div>
+    <h1>Turn Your Product Into <span class="grad">Scroll-Stopping Video Ads</span> That Actually Sell.</h1>
+    <p class="lead">
+      We produce Apple-style SaaS launch films, kinetic explainer Reels/Shorts, and automated Facebook &amp; YouTube growth systems — without \$3,000 agency retainers.
+    </p>
+    <div class="hero-cta">
+      <a id="hero-wa" href="#book" class="btn btn-primary">Request a Free 12s Sample</a>
+      <a href="#work" class="btn btn-ghost">Watch Demo Reels ↓</a>
+    </div>
+    <div class="trust">
+      <span>⚡ <strong>48-Hour</strong> turnaround</span>
+      <span>🌍 <strong>USD &amp; NGN</strong> payments supported</span>
+      <span>📈 Built for <strong>YouTube Shorts, Reels, TikTok &amp; Meta Ads</strong></span>
+    </div>
+  </header>
+
+  <section id="work" class="wrap">
+    <div class="sec-head">
+      <h2>Watch Our Studio Samples</h2>
+      <p>Every video is engineered for 3-second hook retention, bold kinetic captions, and clear buyer calls to action.</p>
+    </div>
+    <div class="demo-grid">
+      <div class="demo-card">
+        <div class="video-box">
+          <video controls playsinline preload="metadata" src="01_saas_launch_demo.mp4"></video>
+        </div>
+        <div class="demo-body">
+          <span class="tag">International · SaaS &amp; Tech</span>
+          <h3>SaaS Product Launch &amp; App Teaser</h3>
+          <p>Turn a landing page or screen recording into a high-trust launch video for Product Hunt, X, and paid ads.</p>
+        </div>
+      </div>
+
+      <div class="demo-card">
+        <div class="video-box">
+          <video controls playsinline preload="metadata" src="02_local_business_promo.mp4"></video>
+        </div>
+        <div class="demo-body">
+          <span class="tag">Local Business · Meta Ads</span>
+          <h3>High-Converting Business Promo Ad</h3>
+          <p>Replaces boring static flyers with animated video commercials built to drive daily WhatsApp &amp; DM inquiries.</p>
+        </div>
+      </div>
+
+      <div class="demo-card">
+        <div class="video-box">
+          <video controls playsinline preload="metadata" src="03_viral_explainer_short.mp4"></video>
+        </div>
+        <div class="demo-body">
+          <span class="tag">Retention · Shorts &amp; Reels</span>
+          <h3>Viral Explainer &amp; Brand Growth Short</h3>
+          <p>Done-for-you daily vertical video engine with studio voiceover, synced karaoke captions, and SEO optimization.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="wrap">
+    <div class="sec-head">
+      <h2>Simple, Transparent Pricing</h2>
+      <p>Switch between Global (USD) and Nigeria Local (NGN) packages below. 50% upfront to start, 48-hour first draft.</p>
+    </div>
+
+    <div class="currency-bar">
+      <div class="toggle" role="tablist">
+        <button id="btn-usd" class="active" onclick="setCurrency('USD')">🌍 Global (USD $)</button>
+        <button id="btn-ngn" onclick="setCurrency('NGN')">🇳🇬 Nigeria Local (NGN ₦)</button>
+      </div>
+    </div>
+
+    <div id="plans-grid" class="price-grid"></div>
+  </section>
+
+  <section id="book" class="wrap">
+    <div class="cta-box">
+      <h2>Want to See Your Brand Before You Pay?</h2>
+      <p>Send us your website, product link, or business page — we'll send back a custom 12-second concept preview and exact quote within 24 hours.</p>
+      <div class="hero-cta">
+        <a id="cta-wa" href="#" target="_blank" rel="noopener" class="btn btn-wa">💬 Chat on WhatsApp Now</a>
+        <a id="cta-mail" href="#" class="btn btn-ghost">✉️ Send Project Brief via Email</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      © <span id="yr"></span> ApexFrame Studio · Video Production, Product Demos &amp; Automated Social Growth.
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================================
+    // 1-LINE STUDIO CONFIG — REPLACE THESE WITH YOUR REAL DETAILS BEFORE DEPLOY
+    // =========================================================================
+    const STUDIO = {
+      whatsappNumber: "2348107301078",
+      email: "apexframestudios312@gmail.com",
+      paystackStarterUrl: "#book",
+      intlCheckoutUrl: "#book",
+    };
+
+    const PLANS = {
+      USD: [
+        {
+          name: "Starter Launch Video",
+          desc: "Best for SaaS founders, indie apps & Product Hunt launches.",
+          price: "$150",
+          unit: "/ one-time",
+          featured: false,
+          features: [
+            "1x 45–60s Apple-style animated launch or demo video",
+            "Studio US/UK voiceover + synced kinetic captions",
+            "Both 16:9 (Web/YouTube) & 9:16 (Reels/X) exports",
+            "48-hour turnaround + 2 revision rounds"
+          ],
+          cta: "Order Launch Video ($150)",
+          msg: "Hi ApexFrame Studio! I'd like to order the $150 Starter Launch Video."
+        },
+        {
+          name: "Launch + Viral Pack",
+          desc: "Full product launch film plus 4 short-form growth clips.",
+          price: "$350",
+          unit: "/ package",
+          featured: true,
+          badge: "Most Popular",
+          features: [
+            "1x 60s Flagship SaaS Demo / Commercial Video",
+            "4x High-retention 9:16 Shorts / Reels / TikToks",
+            "Hook scripting + custom visual assets + SFX mix",
+            "YouTube / X / Product Hunt thumbnail & SEO copy"
+          ],
+          cta: "Book Launch Pack ($350)",
+          msg: "Hi ApexFrame Studio! I want to book the $350 Launch + Viral Pack."
+        },
+        {
+          name: "Monthly Growth Engine",
+          desc: "Hands-free daily short-form content & channel growth.",
+          price: "$800",
+          unit: "/ month",
+          featured: false,
+          features: [
+            "12x Custom vertical videos / month (Reels, Shorts, TikTok)",
+            "Full YouTube & Meta scheduling + SEO optimization",
+            "Bi-weekly hook & retention optimization",
+            "Priority 24-hour WhatsApp/Slack studio support"
+          ],
+          cta: "Start Monthly Retainer ($800)",
+          msg: "Hi ApexFrame Studio! I'm interested in the $800/mo Growth Engine retainer."
+        }
+      ],
+      NGN: [
+        {
+          name: "Business Promo Pack",
+          desc: "Stop boosting static flyers — get studio video ads that convert.",
+          price: "₦80,000",
+          unit: "/ month",
+          featured: false,
+          features: [
+            "8x Animated promo & explainer videos for your business",
+            "Voiceover + bold captions + WhatsApp lead CTA",
+            "Scheduled posting on Facebook & Instagram",
+            "Ideal for real estate, auto dealers, solar & retail"
+          ],
+          cta: "Start Promo Pack (₦80k/mo)",
+          msg: "Hi ApexFrame Studio! I want to start the ₦80,000/month Business Promo Pack."
+        },
+        {
+          name: "Pro Growth + Meta Suite",
+          desc: "Complete monthly video production + automated page management.",
+          price: "₦180,000",
+          unit: "/ month",
+          featured: true,
+          badge: "Best Value",
+          features: [
+            "16x Studio promo, educational & testimonial videos/mo",
+            "Full Facebook Page + Instagram Reels + YouTube Shorts posting",
+            "Viral SEO captions, hashtags & ad-ready creatives",
+            "Monthly analytics & lead-conversion report"
+          ],
+          cta: "Book Pro Growth (₦180k/mo)",
+          msg: "Hi ApexFrame Studio! I want to book the ₦180,000/month Pro Growth + Meta Suite package."
+        },
+        {
+          name: "Website + Video Launch",
+          desc: "Modern business website / AI funnel + launch video ads.",
+          price: "₦350,000",
+          unit: "/ one-time",
+          featured: false,
+          features: [
+            "Fast, mobile-first business website with WhatsApp & Paystack",
+            "4x Custom commercial video ads to launch immediately",
+            "Google Search SEO setup + custom domain connection",
+            "7-day full delivery from kickoff to launch"
+          ],
+          cta: "Book Website + Ads (₦350k)",
+          msg: "Hi ApexFrame Studio! I want the ₦350,000 Website + Video Launch bundle."
+        }
+      ]
+    };
+
+    function waUrl(text) {
+      return `https://wa.me/${STUDIO.whatsappNumber}?text=${encodeURIComponent(text)}`;
+    }
+
+    function mailUrl(subject, body) {
+      return `mailto:${STUDIO.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+
+    function setCurrency(curr) {
+      document.getElementById("btn-usd").classList.toggle("active", curr === "USD");
+      document.getElementById("btn-ngn").classList.toggle("active", curr === "NGN");
+      const isUsd = curr === "USD";
+      const grid = document.getElementById("plans-grid");
+      grid.innerHTML = PLANS[curr].map(p => {
+        const href = isUsd
+          ? mailUrl(`ApexFrame Studio — ${p.name}`, `${p.msg}\n\nProduct/Website URL:\nDeadline:\n`)
+          : waUrl(p.msg);
+        const targetAttr = isUsd ? "" : `target="_blank" rel="noopener"`;
+        return `
+        <div class="price-card ${p.featured ? "featured" : ""}">
+          ${p.badge ? `<div class="badge-pop">${p.badge}</div>` : ""}
+          <div>
+            <div class="plan-name">${p.name}</div>
+            <div class="plan-desc">${p.desc}</div>
+            <div class="price">${p.price} <span>${p.unit}</span></div>
+            <ul class="feat-list">${p.features.map(f => `<li>${f}</li>`).join("")}</ul>
+          </div>
+          <a href="${href}" ${targetAttr} class="btn ${p.featured ? "btn-primary" : "btn-ghost"}" style="width:100%;">
+            ${p.cta}
+          </a>
+        </div>
+      `;
+      }).join("");
+
+      const ctaWa = document.getElementById("cta-wa");
+      const ctaMail = document.getElementById("cta-mail");
+      if (isUsd) {
+        ctaMail.className = "btn btn-primary";
+        ctaWa.className = "btn btn-ghost";
+      } else {
+        ctaWa.className = "btn btn-wa";
+        ctaMail.className = "btn btn-ghost";
+      }
+    }
+
+    document.getElementById("yr").textContent = new Date().getFullYear();
+    document.getElementById("cta-wa").href = waUrl("Hi ApexFrame Studio! I'd like a free 12-second video concept preview for my business.");
+    document.getElementById("cta-mail").href = mailUrl(
+      "Free 12s Teaser Request — ApexFrame Studio",
+      "Hi ApexFrame Studio,\n\nHere is my website / product link:\n\nGoal for the video:\n"
+    );
+    setCurrency("USD");
+  </script>
+</body>
+</html>
