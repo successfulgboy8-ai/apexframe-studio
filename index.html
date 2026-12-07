@@ -304,7 +304,8 @@
             "Both 16:9 (Web/YouTube) & 9:16 (Reels/X) exports",
             "48-hour turnaround + 2 revision rounds"
           ],
-          cta: "Order Launch Video ($150)",
+          cta: "Order Now ($150)",
+          payUrl: "https://selar.com/199461165f",
           msg: "Hi ApexFrame Studio! I'd like to order the $150 Starter Launch Video."
         },
         {
@@ -321,6 +322,7 @@
             "YouTube / X / Product Hunt thumbnail & SEO copy"
           ],
           cta: "Book Launch Pack ($350)",
+          payUrl: "https://selar.com/274l74q175",
           msg: "Hi ApexFrame Studio! I want to book the $350 Launch + Viral Pack."
         },
         {
@@ -336,6 +338,7 @@
             "Priority 24-hour WhatsApp/Slack studio support"
           ],
           cta: "Start Monthly Retainer ($800)",
+          payUrl: "https://selar.com/439i96264i",
           msg: "Hi ApexFrame Studio! I'm interested in the $800/mo Growth Engine retainer."
         }
       ],
@@ -406,13 +409,13 @@
       const isUsd = curr === "USD";
       const grid = document.getElementById("plans-grid");
       grid.innerHTML = PLANS[curr].map(p => {
-        const href = isUsd
+        const href = p.payUrl || (isUsd
           ? mailUrl(`ApexFrame Studio — ${p.name}`, `${p.msg}\n\nProduct/Website URL:\nDeadline:\n`)
-          : (p.payUrl || waUrl(p.msg));
-        const targetAttr = isUsd ? "" : `target="_blank" rel="noopener"`;
-        const waSubLink = !isUsd && p.payUrl
-          ? `<a href="${waUrl(p.msg)}" target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:10px;font-size:0.84rem;color:var(--muted);">Or chat on WhatsApp first →</a>`
-          : "";
+          : waUrl(p.msg));
+        const targetAttr = `target="_blank" rel="noopener"`;
+        const subLink = isUsd
+          ? `<a href="${mailUrl(`ApexFrame Studio — ${p.name}`, `${p.msg}\n\nProduct/Website URL:\nDeadline:\n`)}" style="display:block;text-align:center;margin-top:10px;font-size:0.84rem;color:var(--muted);">Or email your brief first →</a>`
+          : `<a href="${waUrl(p.msg)}" target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:10px;font-size:0.84rem;color:var(--muted);">Or chat on WhatsApp first →</a>`;
         return `
         <div class="price-card ${p.featured ? "featured" : ""}">
           ${p.badge ? `<div class="badge-pop">${p.badge}</div>` : ""}
@@ -426,7 +429,7 @@
             <a href="${href}" ${targetAttr} class="btn ${p.featured ? "btn-primary" : "btn-ghost"}" style="width:100%;">
               ${p.cta}
             </a>
-            ${waSubLink}
+            ${subLink}
           </div>
         </div>
       `;
