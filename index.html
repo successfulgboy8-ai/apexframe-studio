@@ -7,11 +7,13 @@
   <meta name="description" content="Custom vertical promo videos, SaaS product launch reels, and localized commercials for real estate teams and growing brands — 48-hour first draft." />
   <link rel="icon" type="image/png" href="./favicon.png" />
   <link rel="apple-touch-icon" href="./apexframe_logo.png" />
+  <link rel="canonical" href="https://getapexframe.com/" />
+  <meta property="og:url" content="https://getapexframe.com/" />
   <meta property="og:title" content="ApexFrame Studio — Real Estate Reels, Product Demos &amp; Video Ads" />
   <meta property="og:description" content="Custom vertical promo videos, SaaS product demos, and localized commercials — preview a 12-second concept before you pay." />
-  <meta property="og:image" content="https://apexframe-studio.github.io/apexframe_logo_wide.png" />
+  <meta property="og:image" content="https://getapexframe.com/apexframe_logo_wide.png" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://apexframe-studio.github.io/apexframe_logo_wide.png" />
+  <meta name="twitter:image" content="https://getapexframe.com/apexframe_logo_wide.png" />
   <style>
     :root {
       --bg: #07090f;
@@ -206,7 +208,7 @@
     <div class="pill"><span class="dot"></span> Custom Property, SaaS &amp; Promo Videos · 48-Hour First Draft</div>
     <h1>Turn Your Offer Into <span class="grad">Clear, Studio-Grade Video</span> Built to Convert.</h1>
     <p class="lead">
-      Bespoke vertical Meta &amp; Shorts reels for real estate firms, clear product launch videos, and localized voiceover ads — preview a custom 12-second concept first before paying.
+      Bespoke vertical Meta &amp; Shorts reels for real estate firms, Apple-grade kinetic UI product launch films, and real-presenter promos — preview a custom 12-second concept first before paying.
     </p>
     <div class="hero-cta">
       <a id="hero-wa" href="#book" class="btn btn-primary">Request a Free 12s Sample</a>
@@ -222,7 +224,7 @@
   <section id="work" class="wrap">
     <div class="sec-head">
       <h2>Watch Our Concept Studio Reels</h2>
-      <p>Sample spec reels combining localized voiceovers, clean UI/property pacing, and kinetic captions. Ask for a custom 12s draft using your own product or listing.</p>
+      <p>Sample spec reels pairing authentic presenter footage, kinetic UI motion, and custom sound design. Ask for a custom 12s draft using your own product or listing.</p>
     </div>
     <div class="demo-grid">
       <div class="demo-card">
@@ -243,7 +245,7 @@
         <div class="demo-body">
           <span class="tag">United States · SaaS &amp; Tech</span>
           <h3>SaaS Product Launch &amp; Workflow Reel</h3>
-          <p>Crisp UI motion graphics, synchronized kinetic typography, and clear workflow storytelling built for launch pages and social feeds.</p>
+          <p>Apple-grade dark UI motion graphics, kinetic typography, and custom sound design built for landing pages, Product Hunt, and X.</p>
         </div>
       </div>
 
@@ -281,8 +283,10 @@
       <h2>Want to See Your Brand Before You Pay?</h2>
       <p>Send us your website, product link, or business page — we'll send back a custom 12-second concept preview and exact quote within 24 hours.</p>
       <div class="hero-cta">
-        <a id="cta-wa" href="#" target="_blank" rel="noopener" class="btn btn-wa">💬 Chat on WhatsApp Now</a>
-        <a id="cta-mail" href="#" class="btn btn-ghost">✉️ Send Project Brief via Email</a>
+        <a id="cta-gmail" href="#" target="_blank" rel="noopener" class="btn btn-primary">✉️ Open in Gmail</a>
+        <a id="cta-mail" href="#" class="btn btn-ghost">Email App</a>
+        <button id="copy-email-btn" type="button" class="btn btn-ghost">📋 Copy support@getapexframe.com</button>
+        <a id="cta-wa" href="#" target="_blank" rel="noopener" class="btn btn-wa">💬 Chat on WhatsApp</a>
       </div>
     </div>
   </section>
@@ -308,7 +312,7 @@
       <div class="price-card">
         <div>
           <h3>Refund &amp; Sample Guarantee</h3>
-          <p class="desc" style="min-height:auto;margin-top:8px;">Preview a tailored 12-second concept first before paying. Full refund if first draft is not delivered on schedule or fails agreed brief specs. Email <a href="mailto:apexframestudios312@gmail.com" style="color:var(--accent);">apexframestudios312@gmail.com</a>.</p>
+          <p class="desc" style="min-height:auto;margin-top:8px;">Preview a tailored 12-second concept first before paying. Full refund if first draft is not delivered on schedule or fails agreed brief specs. Email <a href="mailto:support@getapexframe.com" style="color:var(--accent);">support@getapexframe.com</a>.</p>
         </div>
       </div>
     </div>
@@ -322,7 +326,7 @@
         <a href="#pricing">Pricing</a>
         <a href="#policy">Terms &amp; Refunds</a>
         <a href="https://selar.com/m/apexframestudios" target="_blank" rel="noopener">Selar Store</a>
-        <a href="mailto:apexframestudios312@gmail.com">apexframestudios312@gmail.com</a>
+        <a href="mailto:support@getapexframe.com">support@getapexframe.com</a>
       </span>
     </div>
   </footer>
@@ -333,7 +337,7 @@
     // =========================================================================
     const STUDIO = {
       whatsappNumber: "2348107301078",
-      email: "apexframestudios312@gmail.com",
+      email: "support@getapexframe.com",
       paystackStarterUrl: "#book",
       intlCheckoutUrl: "#book",
     };
@@ -348,7 +352,7 @@
           featured: false,
           features: [
             "1x 45–60s clean UI & kinetic-type launch video",
-            "Studio US/UK voiceover + synced captions",
+            "Kinetic typography & custom sound design (zero robotic audio)",
             "Both 16:9 (Web/YouTube) & 9:16 (Reels/X) exports",
             "48-hour first draft + 2 revision rounds"
           ],
@@ -451,6 +455,10 @@
       return `mailto:${STUDIO.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     }
 
+    function gmailUrl(subject, body) {
+      return `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(STUDIO.email)}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+
     function setCurrency(curr) {
       document.getElementById("btn-usd").classList.toggle("active", curr === "USD");
       document.getElementById("btn-ngn").classList.toggle("active", curr === "NGN");
@@ -484,22 +492,36 @@
       }).join("");
 
       const ctaWa = document.getElementById("cta-wa");
+      const ctaGmail = document.getElementById("cta-gmail");
       const ctaMail = document.getElementById("cta-mail");
       if (isUsd) {
-        ctaMail.className = "btn btn-primary";
+        ctaGmail.className = "btn btn-primary";
         ctaWa.className = "btn btn-ghost";
       } else {
         ctaWa.className = "btn btn-wa";
-        ctaMail.className = "btn btn-ghost";
+        ctaGmail.className = "btn btn-ghost";
       }
     }
 
+    const BRIEF_SUBJ = "Free 12s Teaser Request — ApexFrame Studio";
+    const BRIEF_BODY = "Hi ApexFrame Studio,\n\nHere is my website / product link:\n\nGoal for the video:\n";
     document.getElementById("yr").textContent = new Date().getFullYear();
     document.getElementById("cta-wa").href = waUrl("Hi ApexFrame Studio! I'd like a free 12-second video concept preview for my business.");
-    document.getElementById("cta-mail").href = mailUrl(
-      "Free 12s Teaser Request — ApexFrame Studio",
-      "Hi ApexFrame Studio,\n\nHere is my website / product link:\n\nGoal for the video:\n"
-    );
+    document.getElementById("cta-gmail").href = gmailUrl(BRIEF_SUBJ, BRIEF_BODY);
+    document.getElementById("cta-mail").href = mailUrl(BRIEF_SUBJ, BRIEF_BODY);
+    const copyEmailBtn = document.getElementById("copy-email-btn");
+    if (copyEmailBtn) {
+      copyEmailBtn.addEventListener("click", () => {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(STUDIO.email).then(() => {
+            copyEmailBtn.textContent = "✓ Copied support@getapexframe.com";
+            setTimeout(() => { copyEmailBtn.textContent = "📋 Copy support@getapexframe.com"; }, 2600);
+          });
+        } else {
+          window.prompt("Copy ApexFrame Studio email:", STUDIO.email);
+        }
+      });
+    }
     setCurrency("USD");
   </script>
 </body>
