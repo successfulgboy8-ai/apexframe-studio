@@ -149,7 +149,7 @@
       background: linear-gradient(135deg, var(--accent), var(--accent2)); color: #fff;
     }
 
-    .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 22px; }
+    .price-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
     .price-card {
       background: var(--card); border: 1px solid var(--border); border-radius: 22px;
       padding: 28px; display: flex; flex-direction: column; justify-content: space-between;
@@ -217,6 +217,7 @@
     <div class="trust">
       <span>⚡ <strong>48-Hour</strong> first draft</span>
       <span>🌍 <strong>USD &amp; NGN</strong> payments supported</span>
+      <span>🛡️ <strong>Milestone Escrow</strong> via <a href="https://contra.com/apexframe_studios_wbme4vyk/services" target="_blank" rel="noopener" style="color:var(--green);text-decoration:underline;text-underline-offset:3px;">Contra</a></span>
       <span>🎬 Built for <strong>YouTube Shorts, Reels, TikTok &amp; Meta Ads</strong></span>
     </div>
   </header>
@@ -259,6 +260,17 @@
           <p>British presenter hook with clean macro product framing tailored for vertical Meta Ads and YouTube Shorts.</p>
         </div>
       </div>
+
+      <div class="demo-card">
+        <div class="video-box">
+          <video controls playsinline preload="metadata" src="03_viral_explainer_short.mp4"></video>
+        </div>
+        <div class="demo-body">
+          <span class="tag">3D Cutaway · Explainers &amp; X-Ray</span>
+          <h3>3D Cutaway &amp; Faceless Authority Explainer</h3>
+          <p>Volumetric X-Ray cutaways, kinetic callouts, and narration showing inside your product or engineering system.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -276,6 +288,18 @@
     </div>
 
     <div id="plans-grid" class="price-grid"></div>
+
+    <div style="margin-top:26px;background:rgba(16,185,129,0.08);border:1px solid rgba(16,185,129,0.32);border-radius:18px;padding:22px 24px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between;">
+      <div style="max-width:600px;">
+        <div style="font-size:0.78rem;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;color:#34d399;margin-bottom:4px;">🛡️ Prefer Escrow Protection? (US / UK / EU / Global)</div>
+        <div style="font-size:1.05rem;font-weight:800;margin-bottom:4px;">Book ApexFrame Studio via Contra — 0% Client Commission</div>
+        <div style="font-size:0.88rem;color:var(--muted);">Pay through protected milestones instead of direct checkout. Fixed packages live now: <strong>24h SaaS Launch Teaser ($75)</strong> &amp; <strong>Full 3-Cut Launch Pack ($195)</strong>.</div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;">
+        <a href="https://contra.com/apexframe_studios_wbme4vyk/services" target="_blank" rel="noopener" class="btn btn-wa">View Contra Services ↗</a>
+        <a href="https://contra.com/s/Qv3lc3W2-full-product-launch-video-pack-3-cuts" target="_blank" rel="noopener" class="btn btn-ghost">Book 3-Cut Pack ($195)</a>
+      </div>
+    </div>
   </section>
 
   <section id="book" class="wrap">
@@ -286,6 +310,7 @@
         <a id="cta-gmail" href="#" target="_blank" rel="noopener" class="btn btn-primary">✉️ Open in Gmail</a>
         <a id="cta-mail" href="#" class="btn btn-ghost">Email App</a>
         <button id="copy-email-btn" type="button" class="btn btn-ghost">📋 Copy support@getapexframe.com</button>
+        <a href="https://contra.com/apexframe_studios_wbme4vyk/services" target="_blank" rel="noopener" class="btn btn-ghost">🛡️ Book via Contra Escrow</a>
         <a id="cta-wa" href="#" target="_blank" rel="noopener" class="btn btn-wa">💬 Chat on WhatsApp</a>
       </div>
     </div>
@@ -325,6 +350,7 @@
         <a href="#work">Showcase</a>
         <a href="#pricing">Pricing</a>
         <a href="#policy">Terms &amp; Refunds</a>
+        <a href="https://contra.com/apexframe_studios_wbme4vyk/services" target="_blank" rel="noopener">Contra (Escrow)</a>
         <a href="https://selar.com/m/apexframestudios" target="_blank" rel="noopener">Selar Store</a>
         <a href="mailto:support@getapexframe.com">support@getapexframe.com</a>
       </span>
@@ -345,13 +371,30 @@
     const PLANS = {
       USD: [
         {
+          name: "24h Express Ad Cut",
+          desc: "Low-risk starter closer for Reels, X, Product Hunt & Meta feeds.",
+          price: "$49",
+          unit: "/ one-time",
+          featured: false,
+          badge: "Fast Start",
+          features: [
+            "1x 15s vertical or 16:9 high-impact promo cut",
+            "Custom voiceover (client voice, approved VO, or music-only) + word-synced captions",
+            "Custom sound design & broadcast -14 LUFS audio mix",
+            "Delivered ready to post within 24 hours"
+          ],
+          cta: "Order Express Cut ($49)",
+          payUrl: "https://selar.com/9i2t722e71?currency=USD",
+          msg: "Hi ApexFrame Studio! I'd like the $49 24-Hour Express Ad Cut for my business."
+        },
+        {
           name: "Starter Launch Video",
-          desc: "Best for SaaS founders, indie apps & Product Hunt launches.",
+          desc: "Best for SaaS founders, 3D cutaway demos & product launches.",
           price: "$150",
           unit: "/ one-time",
           featured: false,
           features: [
-            "1x 45–60s clean UI & kinetic-type launch video",
+            "1x 45–60s clean UI / 3D cutaway explainer video",
             "Kinetic typography & custom sound design (zero robotic audio)",
             "Both 16:9 (Web/YouTube) & 9:16 (Reels/X) exports",
             "48-hour first draft + 2 revision rounds"
@@ -368,7 +411,7 @@
           featured: true,
           badge: "Most Popular",
           features: [
-            "1x 60s Flagship SaaS Demo / Commercial Video",
+            "1x 60s Flagship SaaS Demo / 3D Cutaway Film",
             "4x High-retention 9:16 Shorts / Reels / TikToks",
             "Hook scripting + custom visual assets + SFX mix",
             "YouTube / X / Product Hunt thumbnail & headline copy"
@@ -379,13 +422,13 @@
         },
         {
           name: "Monthly Content Engine",
-          desc: "Consistent short-form video ads & creative iterations each month.",
+          desc: "Done-for-you short-form video ads & channel automation.",
           price: "$800",
           unit: "/ month",
           featured: false,
           features: [
             "12x Custom vertical videos / month (Reels, Shorts, TikTok)",
-            "Custom hooks, caption pacing & platform formatting",
+            "YouTube / Meta SEO packaging, thumbnails & covers",
             "Bi-weekly creative refreshes based on campaign feedback",
             "Direct WhatsApp & email studio communication"
           ],
@@ -395,6 +438,23 @@
         }
       ],
       NGN: [
+        {
+          name: "24h Express Ad Cut",
+          desc: "Fast, low-friction 15s ad cut to test Meta & WhatsApp leads today.",
+          price: "₦35,000",
+          unit: "/ one-time",
+          featured: false,
+          badge: "Express 24h",
+          features: [
+            "1x 15s custom promo cut using your product/site visuals",
+            "Bold captions + WhatsApp lead CTA + studio sound mix",
+            "Upgrade cleanly to the monthly promo pack anytime",
+            "Delivered in 24 hours after asset confirmation"
+          ],
+          cta: "Order Express (₦35k · WhatsApp / Selar)",
+          payUrl: "https://selar.com/9i2t722e71",
+          msg: "Hi ApexFrame Studio! I want to book the ₦35,000 24-Hour Express Ad Cut."
+        },
         {
           name: "Business Promo Pack",
           desc: "Replace static flyers with clean video ads built for Meta & WhatsApp leads.",
